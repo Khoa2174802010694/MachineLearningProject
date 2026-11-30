@@ -1,0 +1,21 @@
+# SmartMaintenancePlanning
+# Khuyen nghi: Python 3.11.x
+
+# Data processing
+numpy
+pandas
+scipy
+
+# Machine learning and model interpretation
+scikit-learn==1.9.1
+xgboost
+shap==0.50.0
+joblib
+
+# Application and visualization
+streamlit
+matplotlib
+seaborn
+
+# Testing utilities
+pytest

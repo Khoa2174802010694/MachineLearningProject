@@ -1,0 +1,58 @@
+{
+  "model_path": "models\\extended_winner_20261128_162850.pkl",
+  "dataset_path": "data\\ai4i2020.csv",
+  "analysis_partition": "TRAIN only",
+  "train_rows": 8000,
+  "sample_rows": 1000,
+  "sample_failures": 34,
+  "sample_failure_rate": 0.034,
+  "transformed_feature_count": 8,
+  "explainer": "shap.TreeExplainer",
+  "output_space": "raw margin / log-odds",
+  "interpretation": "Positive SHAP values push the model output toward the failure class; negative values push it away from the failure class.",
+  "top_features": [
+    {
+      "feature": "num__Torque [Nm]",
+      "mean_abs_shap": 1.3879283666610718
+    },
+    {
+      "feature": "num__Tool wear [min]",
+      "mean_abs_shap": 1.0896893739700317
+    },
+    {
+      "feature": "num__Air temperature [K]",
+      "mean_abs_shap": 0.8503116965293884
+    },
+    {
+      "feature": "num__Rotational speed [rpm]",
+      "mean_abs_shap": 0.6774954795837402
+    },
+    {
+      "feature": "num__Process temperature [K]",
+      "mean_abs_shap": 0.3770946264266968
+    },
+    {
+      "feature": "cat__Type_L",
+      "mean_abs_shap": 0.057566165924072266
+    },
+    {
+      "feature": "cat__Type_H",
+      "mean_abs_shap": 0.028838979080319405
+    },
+    {
+      "feature": "cat__Type_M",
+      "mean_abs_shap": 0.0214866790920496
+    }
+  ],
+  "files": {
+    "global_importance_csv": "outputs\\xgboost_shap_global_importance_20261128_165245.csv",
+    "shap_values_csv": "outputs\\xgboost_shap_values_20261128_165245.csv",
+    "summary_plot": "figures\\xgboost_shap_summary_20261128_165245.png",
+    "bar_plot": "figures\\xgboost_shap_bar_20261128_165245.png",
+    "dependence_plots": [
+      "figures\\xgboost_shap_dependence_num__torque_nm_20261128_165245.png",
+      "figures\\xgboost_shap_dependence_num__tool_wear_min_20261128_165245.png",
+      "figures\\xgboost_shap_dependence_num__air_temperature_k_20261128_165245.png"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+﻿feature,display_value,unit,shap_value,direction
+Torque [Nm],8.8,Nm,5.233673572540283,toward_failure
+Tool wear [min],142.0,min,-0.5720882415771484,away_from_failure
+Process temperature [K],310.2,K,0.40011927485466003,toward_failure
+Rotational speed [rpm],2737.0,rpm,0.35483282804489136,toward_failure
+Air temperature [K],298.9,K,-0.27755993604660034,away_from_failure
+Type = H,0.0,category indicator,0.10117552429437637,toward_failure
+Type = M,0.0,category indicator,-0.020394068211317062,away_from_failure
+Type = L,1.0,category indicator,0.017327994108200073,toward_failure

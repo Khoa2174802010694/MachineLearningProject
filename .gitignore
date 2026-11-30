@@ -1,0 +1,46 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Local SQLite runtime database (keep schema/source code in Git)
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+database/*.db-journal
+database/*.sqlite-wal
+database/*.sqlite-shm
+!database/.gitkeep
+
+# Local captures and downloaded browser assets
+test_machines_files/

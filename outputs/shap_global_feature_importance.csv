@@ -1,0 +1,9 @@
+﻿rank,feature,mean_absolute_shap
+1,num__Torque [Nm],0.16059770599346906
+2,num__Rotational speed [rpm],0.14055768324368462
+3,num__Tool wear [min],0.10666547740139601
+4,num__Air temperature [K],0.07555807780474848
+5,num__Process temperature [K],0.03707983353060975
+6,cat__Type_L,0.011738810565472933
+7,cat__Type_M,0.005234423000005375
+8,cat__Type_H,0.0018288771588699702

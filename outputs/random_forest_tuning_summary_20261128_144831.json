@@ -1,0 +1,23 @@
+{
+    "experiment": "Random Forest Hyperparameter Tuning",
+    "dataset": "data\\ai4i2020.csv",
+    "target": "Machine failure",
+    "random_state": 42,
+    "test_size": 0.2,
+    "cv": "StratifiedKFold(n_splits=5, shuffle=True)",
+    "selection_metric": "f1",
+    "best_cv_f1_mean": 0.6722020202020202,
+    "best_params": {
+        "classifier__max_depth": null,
+        "classifier__max_features": "sqrt",
+        "classifier__min_samples_leaf": 1,
+        "classifier__min_samples_split": 2,
+        "classifier__n_estimators": 300
+    },
+    "number_of_candidates": 24,
+    "number_of_cv_fits": 120,
+    "test_set_evaluated": false,
+    "model_path": "models\\random_forest_tuned.pkl",
+    "cv_results_path": "outputs\\random_forest_tuning_cv_20261128_144831.csv",
+    "created_at": "2026-11-28T14:48:32"
+}

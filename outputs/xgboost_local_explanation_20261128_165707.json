@@ -1,0 +1,72 @@
+{
+  "model": "XGBoost",
+  "model_path": "models\\extended_winner_20261128_162850.pkl",
+  "data_partition": "TEST demonstration record",
+  "source_row_index": 1391,
+  "actual_failure": 1,
+  "predicted_failure": 1,
+  "threshold": 0.38,
+  "failure_probability": 0.8635402917861938,
+  "shap_output_space": "raw margin / log-odds",
+  "base_value_raw_margin": -3.3920767307281494,
+  "top_contributions": [
+    {
+      "feature": "num__Torque [Nm]",
+      "transformed_value": -3.114443924505879,
+      "shap_value": 5.233673572540283,
+      "direction": "toward_failure"
+    },
+    {
+      "feature": "num__Tool wear [min]",
+      "transformed_value": 0.5394759424482247,
+      "shap_value": -0.5720882415771484,
+      "direction": "away_from_failure"
+    },
+    {
+      "feature": "num__Process temperature [K]",
+      "transformed_value": 0.13109738374017343,
+      "shap_value": 0.40011927485466003,
+      "direction": "toward_failure"
+    },
+    {
+      "feature": "num__Rotational speed [rpm]",
+      "transformed_value": 6.617850088875313,
+      "shap_value": 0.35483282804489136,
+      "direction": "toward_failure"
+    },
+    {
+      "feature": "num__Air temperature [K]",
+      "transformed_value": -0.5536331636315563,
+      "shap_value": -0.27755993604660034,
+      "direction": "away_from_failure"
+    },
+    {
+      "feature": "cat__Type_H",
+      "transformed_value": 0.0,
+      "shap_value": 0.10117552429437637,
+      "direction": "toward_failure"
+    },
+    {
+      "feature": "cat__Type_M",
+      "transformed_value": 0.0,
+      "shap_value": -0.020394068211317062,
+      "direction": "away_from_failure"
+    },
+    {
+      "feature": "cat__Type_L",
+      "transformed_value": 1.0,
+      "shap_value": 0.017327994108200073,
+      "direction": "toward_failure"
+    }
+  ],
+  "original_input_features": {
+    "Type": "L",
+    "Air temperature [K]": 298.9,
+    "Process temperature [K]": 310.2,
+    "Rotational speed [rpm]": 2737,
+    "Torque [Nm]": 8.8,
+    "Tool wear [min]": 142
+  },
+  "waterfall_plot": "figures\\xgboost_local_waterfall_20261128_165707.png",
+  "interpretation_note": "Positive SHAP values push the raw model output toward the failure class; negative values push it away. SHAP values are not probability percentage points."
+}

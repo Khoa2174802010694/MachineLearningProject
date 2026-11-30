@@ -1,0 +1,9 @@
+﻿feature,transformed_value,shap_value,direction
+num__Torque [Nm],-3.114443924505879,5.233673572540283,toward_failure
+num__Tool wear [min],0.5394759424482247,-0.5720882415771484,away_from_failure
+num__Process temperature [K],0.13109738374017343,0.40011927485466003,toward_failure
+num__Rotational speed [rpm],6.617850088875313,0.35483282804489136,toward_failure
+num__Air temperature [K],-0.5536331636315563,-0.27755993604660034,away_from_failure
+cat__Type_H,0.0,0.10117552429437637,toward_failure
+cat__Type_M,0.0,-0.020394068211317062,away_from_failure
+cat__Type_L,1.0,0.017327994108200073,toward_failure
